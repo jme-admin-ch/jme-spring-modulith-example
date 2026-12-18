@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [7.0.0] - 2026-12-18
 
+### Added
+- Flyway migration `V2__outbox_message_headers.sql`: the table `deferred_message_header`, which the
+  transactional outbox of jeap-spring-boot-parent 43 needs to start.
+
 ### Dependencies
 - **ch.admin.bit.jeap:jeap-spring-boot-parent**: 42.8.1 → 43.3.0 (major)
 - **ch.admin.bit.jeap:jeap-oauth-mock-server**: 12.4.0 → 13.1.0 (major)
